@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="LibraryManagement.DataAccess/LibraryManagement.DataAccess.csproj" />
+  <Project Path="LibraryManagement.Interfaces/LibraryManagement.Interfaces.csproj" />
+  <Project Path="LibraryManagement.Managers/LibraryManagement.Managers.csproj" />
+  <Project Path="LibraryManagement.Models/LibraryManagement.Models.csproj" />
+  <Project Path="LibraryManagement.Services/LibraryManagement.Services.csproj" />
+  <Project Path="LibraryManagement/LibraryManagement.csproj" />
+</Solution>
